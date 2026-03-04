@@ -1,0 +1,13 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/types" },
+    { "path": "packages/secrets" },
+    { "path": "packages/sui" },
+    { "path": "packages/policy" },
+    { "path": "packages/vendor" },
+    { "path": "packages/automation" },
+    { "path": "packages/proof" },
+    { "path": "apps/runner" }
+  ]
+}

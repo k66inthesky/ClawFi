@@ -1,0 +1,19 @@
+{
+  "name": "@clawfi/automation",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@clawfi/types": "workspace:*",
+    "playwright": "^1.42.0",
+    "otpauth": "^9.2.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.11.0"
+  }
+}

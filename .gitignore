@@ -1,0 +1,15 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.env
+.env.local
+.env.production
+.dev.vars
+screenshots/
+*.pem
+*.key
+*_cookies.json
+google_cookies.json
+steam_cookies.json
+proof_bundle*.json
+move/*/build/

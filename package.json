@@ -1,0 +1,12 @@
+{
+  "name": "clawfi",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --build",
+    "demo:steam": "pnpm --filter @clawfi/runner exec tsx src/main.ts",
+    "clean": "rm -rf packages/*/dist apps/*/dist"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}

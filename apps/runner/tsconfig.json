@@ -1,0 +1,17 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist"
+  },
+  "include": ["src"],
+  "references": [
+    { "path": "../../packages/types" },
+    { "path": "../../packages/secrets" },
+    { "path": "../../packages/sui" },
+    { "path": "../../packages/policy" },
+    { "path": "../../packages/vendor" },
+    { "path": "../../packages/automation" },
+    { "path": "../../packages/proof" }
+  ]
+}

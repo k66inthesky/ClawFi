@@ -1,0 +1,27 @@
+{
+  "name": "@clawfi/runner",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./src/main.ts",
+  "scripts": {
+    "start": "tsx src/main.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@clawfi/types": "workspace:*",
+    "@clawfi/secrets": "workspace:*",
+    "@clawfi/sui": "workspace:*",
+    "@clawfi/policy": "workspace:*",
+    "@clawfi/vendor": "workspace:*",
+    "@clawfi/automation": "workspace:*",
+    "@clawfi/proof": "workspace:*",
+    "commander": "^12.0.0",
+    "dotenv": "^16.4.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "tsx": "^4.7.0",
+    "@types/node": "^20.11.0"
+  }
+}
